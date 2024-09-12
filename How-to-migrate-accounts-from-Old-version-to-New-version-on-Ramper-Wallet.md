@@ -18,5 +18,7 @@ Step 4: Operate with accounts in New version from now on
 ![tg_image_1954078732](https://github.com/user-attachments/assets/d55c1817-60ff-4d25-ad99-423c8d85f5de)
 **Step 3:** Operate with the account in the **New version** from now on
 ![tg_image_2387914786](https://github.com/user-attachments/assets/02c83138-6fdd-4d98-9a0f-ab2d54ee647b)
-**_*Notice:_**
-_For users of Near projects whose wallet is with underlying Ramper SDK V1, their **Near wallets of the same account will have different addresses in New version and Old version**. Therefore, in case of having funds in the Near wallet of the Old version, users should also transfer them to that of the New version besides migrating account._
+Notice:
+* For users of some Near projects whose wallet is with underlying Ramper SDK V1, their **Near wallets of the same account will have different addresses in New version and Old version**. Therefore, when logging in to Ramper Wallet:
+* * Not only should they migrate accounts, but also transfer their funds (if any) in Near wallet of Old version to Near wallet of the New version. Ramper cannot transfer funds on behalf of users as we don't have access to their accounts or funds.
+* * When logging in or logging out, accounts of these users will be detected --> They can choose New version or Old version to log in at convenience. At the same time, as these users log out, seed phrase to backup is shown in 2 options Multichain and NEAR to emphasis the importance of rechecking Near wallets in Old version and New version.
